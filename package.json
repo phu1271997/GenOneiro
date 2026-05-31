@@ -1,0 +1,11 @@
+{
+  "name": "genoneiro",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A GenLayer dApp that turns AI dream interpretations into on-chain Prophecy NFTs, reminders, and dream points.",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview"
+  }
+}
